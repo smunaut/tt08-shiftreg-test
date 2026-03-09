@@ -1,0 +1,52 @@
+magic
+tech sky130A
+timestamp 1725532767
+use sr_clk_drive  sr_clk_drive_0
+timestamp 1725531691
+transform 1 0 -1575 0 -1 -80
+box 970 -485 1590 -271
+use sr_clk_drive  sr_clk_drive_1
+timestamp 1725531691
+transform 1 0 -1575 0 1 485
+box 970 -485 1590 -271
+use sr_clk_drive  sr_clk_drive_2
+timestamp 1725531691
+transform 1 0 -1575 0 1 867
+box 970 -485 1590 -271
+use sr_clk_drive  sr_clk_drive_3
+timestamp 1725531691
+transform 1 0 -1575 0 -1 302
+box 970 -485 1590 -271
+use sr_test_row  sr_test_row_0
+timestamp 1725532767
+transform 1 0 15 0 -1 1551
+box -15 0 12922 214
+use sr_test_row  sr_test_row_1
+timestamp 1725532767
+transform 1 0 15 0 1 1146
+box -15 0 12922 214
+use sr_test_row  sr_test_row_2
+timestamp 1725532767
+transform 1 0 15 0 1 764
+box -15 0 12922 214
+use sr_test_row  sr_test_row_3
+timestamp 1725532767
+transform 1 0 15 0 -1 1169
+box -15 0 12922 214
+use sr_test_row  sr_test_row_4
+timestamp 1725532767
+transform 1 0 15 0 -1 787
+box -15 0 12922 214
+use sr_test_row  sr_test_row_5
+timestamp 1725532767
+transform 1 0 15 0 1 382
+box -15 0 12922 214
+use sr_test_row  sr_test_row_6
+timestamp 1725532767
+transform 1 0 15 0 1 0
+box -15 0 12922 214
+use sr_test_row  sr_test_row_7
+timestamp 1725532767
+transform 1 0 15 0 -1 405
+box -15 0 12922 214
+<< end >>

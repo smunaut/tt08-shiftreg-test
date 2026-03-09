@@ -1,0 +1,48 @@
+magic
+tech sky130A
+timestamp 1725544615
+<< error_p >>
+rect -15 122 0 200
+rect 3 140 18 182
+rect 50 119 84 203
+<< nwell >>
+rect 0 119 50 203
+<< psubdiff >>
+rect 19 61 36 74
+rect 19 32 36 44
+<< nsubdiff >>
+rect 3 170 20 182
+rect 3 140 20 153
+<< psubdiffcont >>
+rect 19 44 36 61
+<< nsubdiffcont >>
+rect 3 153 20 170
+<< locali >>
+rect 0 211 50 212
+rect 0 194 16 211
+rect 34 194 50 211
+rect 0 193 50 194
+rect 3 170 20 193
+rect 3 145 20 153
+rect 0 96 50 113
+rect 19 61 36 72
+rect 19 21 36 44
+rect 0 20 50 21
+rect 0 3 16 20
+rect 34 3 50 20
+rect 0 2 50 3
+<< viali >>
+rect 16 194 34 211
+rect 16 3 34 20
+<< metal1 >>
+rect 0 211 50 214
+rect 0 194 16 211
+rect 34 194 50 211
+rect 0 191 50 194
+rect 0 116 50 133
+rect 0 81 50 98
+rect 0 20 50 23
+rect 0 3 16 20
+rect 34 3 50 20
+rect 0 0 50 3
+<< end >>

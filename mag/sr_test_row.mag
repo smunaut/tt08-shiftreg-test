@@ -1,0 +1,194 @@
+magic
+tech sky130A
+timestamp 1725532767
+<< nwell >>
+rect -15 119 0 203
+use sr_out  sr_out_0
+timestamp 1725532729
+transform 1 0 12812 0 1 0
+box 0 0 110 214
+use sr_stage  sr_stage_0
+timestamp 1725527087
+transform 1 0 2494 0 1 0
+box -14 0 342 214
+use sr_stage  sr_stage_1
+timestamp 1725527087
+transform 1 0 1468 0 1 0
+box -14 0 342 214
+use sr_stage  sr_stage_2
+timestamp 1725527087
+transform 1 0 1810 0 1 0
+box -14 0 342 214
+use sr_stage  sr_stage_3
+timestamp 1725527087
+transform 1 0 2152 0 1 0
+box -14 0 342 214
+use sr_stage  sr_stage_4
+timestamp 1725527087
+transform 1 0 1076 0 1 0
+box -14 0 342 214
+use sr_stage  sr_stage_5
+timestamp 1725527087
+transform 1 0 734 0 1 0
+box -14 0 342 214
+use sr_stage  sr_stage_6
+timestamp 1725527087
+transform 1 0 392 0 1 0
+box -14 0 342 214
+use sr_stage  sr_stage_7
+timestamp 1725527087
+transform 1 0 50 0 1 0
+box -14 0 342 214
+use sr_stage  sr_stage_8
+timestamp 1725527087
+transform 1 0 5330 0 1 0
+box -14 0 342 214
+use sr_stage  sr_stage_9
+timestamp 1725527087
+transform 1 0 4988 0 1 0
+box -14 0 342 214
+use sr_stage  sr_stage_10
+timestamp 1725527087
+transform 1 0 4646 0 1 0
+box -14 0 342 214
+use sr_stage  sr_stage_11
+timestamp 1725527087
+transform 1 0 4304 0 1 0
+box -14 0 342 214
+use sr_stage  sr_stage_12
+timestamp 1725527087
+transform 1 0 3912 0 1 0
+box -14 0 342 214
+use sr_stage  sr_stage_13
+timestamp 1725527087
+transform 1 0 3570 0 1 0
+box -14 0 342 214
+use sr_stage  sr_stage_14
+timestamp 1725527087
+transform 1 0 3228 0 1 0
+box -14 0 342 214
+use sr_stage  sr_stage_15
+timestamp 1725527087
+transform 1 0 2886 0 1 0
+box -14 0 342 214
+use sr_stage  sr_stage_16
+timestamp 1725527087
+transform 1 0 6064 0 1 0
+box -14 0 342 214
+use sr_stage  sr_stage_17
+timestamp 1725527087
+transform 1 0 5722 0 1 0
+box -14 0 342 214
+use sr_stage  sr_stage_18
+timestamp 1725527087
+transform 1 0 6748 0 1 0
+box -14 0 342 214
+use sr_stage  sr_stage_19
+timestamp 1725527087
+transform 1 0 6406 0 1 0
+box -14 0 342 214
+use sr_stage  sr_stage_20
+timestamp 1725527087
+transform 1 0 7140 0 1 0
+box -14 0 342 214
+use sr_stage  sr_stage_21
+timestamp 1725527087
+transform 1 0 7824 0 1 0
+box -14 0 342 214
+use sr_stage  sr_stage_22
+timestamp 1725527087
+transform 1 0 7482 0 1 0
+box -14 0 342 214
+use sr_stage  sr_stage_23
+timestamp 1725527087
+transform 1 0 8166 0 1 0
+box -14 0 342 214
+use sr_stage  sr_stage_24
+timestamp 1725527087
+transform 1 0 11002 0 1 0
+box -14 0 342 214
+use sr_stage  sr_stage_25
+timestamp 1725527087
+transform 1 0 10660 0 1 0
+box -14 0 342 214
+use sr_stage  sr_stage_26
+timestamp 1725527087
+transform 1 0 10318 0 1 0
+box -14 0 342 214
+use sr_stage  sr_stage_27
+timestamp 1725527087
+transform 1 0 9976 0 1 0
+box -14 0 342 214
+use sr_stage  sr_stage_28
+timestamp 1725527087
+transform 1 0 9584 0 1 0
+box -14 0 342 214
+use sr_stage  sr_stage_29
+timestamp 1725527087
+transform 1 0 9242 0 1 0
+box -14 0 342 214
+use sr_stage  sr_stage_30
+timestamp 1725527087
+transform 1 0 8900 0 1 0
+box -14 0 342 214
+use sr_stage  sr_stage_31
+timestamp 1725527087
+transform 1 0 8558 0 1 0
+box -14 0 342 214
+use sr_stage  sr_stage_32
+timestamp 1725527087
+transform 1 0 11736 0 1 0
+box -14 0 342 214
+use sr_stage  sr_stage_33
+timestamp 1725527087
+transform 1 0 11394 0 1 0
+box -14 0 342 214
+use sr_stage  sr_stage_34
+timestamp 1725527087
+transform 1 0 12420 0 1 0
+box -14 0 342 214
+use sr_stage  sr_stage_35
+timestamp 1725527087
+transform 1 0 12078 0 1 0
+box -14 0 342 214
+use sr_tap  sr_tap_0
+timestamp 1725530986
+transform 1 0 1418 0 1 0
+box -15 0 84 214
+use sr_tap  sr_tap_1
+timestamp 1725530986
+transform 1 0 0 0 1 0
+box -15 0 84 214
+use sr_tap  sr_tap_2
+timestamp 1725530986
+transform 1 0 4254 0 1 0
+box -15 0 84 214
+use sr_tap  sr_tap_3
+timestamp 1725530986
+transform 1 0 2836 0 1 0
+box -15 0 84 214
+use sr_tap  sr_tap_4
+timestamp 1725530986
+transform 1 0 5672 0 1 0
+box -15 0 84 214
+use sr_tap  sr_tap_5
+timestamp 1725530986
+transform 1 0 7090 0 1 0
+box -15 0 84 214
+use sr_tap  sr_tap_6
+timestamp 1725530986
+transform 1 0 9926 0 1 0
+box -15 0 84 214
+use sr_tap  sr_tap_7
+timestamp 1725530986
+transform 1 0 8508 0 1 0
+box -15 0 84 214
+use sr_tap  sr_tap_8
+timestamp 1725530986
+transform 1 0 11344 0 1 0
+box -15 0 84 214
+use sr_tap  sr_tap_9
+timestamp 1725530986
+transform 1 0 12762 0 1 0
+box -15 0 84 214
+<< end >>

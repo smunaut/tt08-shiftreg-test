@@ -1,0 +1,44 @@
+.lib /home/tnt/projects/asic/pdk//sky130A/libs.tech/combined/sky130.lib.spice tt
+
+.include ../mag/tt_um_shiftreg_test.pex.spice
+.include ../mag/tt_um_shiftreg_test.lvs.spice
+
+V1 VDD GND 1.8
+
+X1 clk ena rst_n ui_in[0] ui_in[1] ui_in[2] ui_in[3] ui_in[4]
++ ui_in[5] ui_in[6] ui_in[7] uio_in[0] uio_in[1] uio_in[2] uio_in[3] uio_in[4] uio_in[5]
++ uio_in[6] uio_in[7] uio_oe[0] uio_oe[1] uio_oe[2] uio_oe[3] uio_oe[4] uio_oe[5]
++ uio_oe[6] uio_oe[7] uio_out[0] uio_out[1] uio_out[2] uio_out[3] uio_out[4] uio_out[5]
++ uio_out[6] uio_out[7] uo_out[0] uo_out[1] uo_out[2] uo_out[3] uo_out[4] uo_out[5]
++ uo_out[6] uo_out[7] GND VDD tt_um_shiftreg_test_pex
+
+V0 clk GND PULSE(1.8 0 0n 0.2n 0.2n 4.8n 10n)
+R1 GND ena 0
+R2 GND rst_n 0
+
+V10 ui_in[0] GND PULSE(0 1.8 1n 0.1n 0.1n 10n  20n)
+V11 ui_in[1] GND PULSE(0 1.8 1n 0.1n 0.1n 20n  40n)
+V12 ui_in[2] GND PULSE(0 1.8 1n 0.1n 0.1n 40n  80n)
+V13 ui_in[3] GND PULSE(0 1.8 1n 0.1n 0.1n 80n 160n)
+R14 ui_in[0] ui_in[4] 0
+R15 ui_in[1] ui_in[5] 0
+R16 ui_in[2] ui_in[6] 0
+R17 ui_in[3] ui_in[7] 0
+
+V20 uio_in[0] GND PULSE(0.0 1.8 0n 0.2n 0.2n 4.8n 10n)
+V21 uio_in[1] GND PULSE(1.8 0.0 0n 0.2n 0.2n 4.8n 10n)
+R22 GND uio_in[2] 10k
+R23 GND uio_in[3] 10k
+R24 GND uio_in[4] 10k
+R25 GND uio_in[5] 10k
+R26 GND uio_in[6] 10k
+R27 GND uio_in[7] 10k
+
+
+.control
+save all
+tran 5n 500n
+.endc
+
+
+.end

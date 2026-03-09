@@ -1,0 +1,81 @@
+magic
+tech sky130A
+timestamp 1725532729
+<< nwell >>
+rect 0 119 110 203
+<< pmos >>
+rect 48 137 63 179
+<< nmoslvt >>
+rect 48 35 63 77
+<< ndiff >>
+rect 19 63 48 77
+rect 19 46 25 63
+rect 42 46 48 63
+rect 19 35 48 46
+rect 63 63 92 77
+rect 63 46 69 63
+rect 86 46 92 63
+rect 63 35 92 46
+<< pdiff >>
+rect 19 168 48 179
+rect 19 151 25 168
+rect 42 151 48 168
+rect 19 137 48 151
+rect 63 168 92 179
+rect 63 151 69 168
+rect 86 151 92 168
+rect 63 137 92 151
+<< ndiffc >>
+rect 25 46 42 63
+rect 69 46 86 63
+<< pdiffc >>
+rect 25 151 42 168
+rect 69 151 86 168
+<< poly >>
+rect 48 179 63 192
+rect 48 121 63 137
+rect 28 113 63 121
+rect 28 96 33 113
+rect 50 96 63 113
+rect 28 88 63 96
+rect 48 77 63 88
+rect 48 22 63 35
+<< polycont >>
+rect 33 96 50 113
+<< locali >>
+rect 0 211 110 212
+rect 0 194 10 211
+rect 100 194 110 211
+rect 0 193 110 194
+rect 25 168 42 193
+rect 25 143 42 151
+rect 69 168 86 176
+rect 33 113 50 121
+rect 0 96 33 113
+rect 33 88 50 96
+rect 69 113 86 151
+rect 25 63 42 71
+rect 25 21 42 46
+rect 69 63 86 96
+rect 69 38 86 46
+rect 0 20 100 21
+rect 0 3 10 20
+rect 0 2 100 3
+<< viali >>
+rect 10 194 100 211
+rect 69 96 86 113
+rect 10 3 100 20
+<< metal1 >>
+rect 0 211 110 214
+rect 0 194 10 211
+rect 100 194 110 211
+rect 0 191 110 194
+rect 63 113 92 116
+rect 63 96 69 113
+rect 86 96 110 113
+rect 63 93 92 96
+rect 0 20 110 23
+rect 0 3 10 20
+rect 100 3 110 20
+rect 0 0 110 3
+<< end >>
